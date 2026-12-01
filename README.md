@@ -46,16 +46,3 @@ _Custom integration for **Home Assistant** (**HACS** compatible) to connect Swit
 3. Busca **SwitchBot CO2 & Meter (Cloud Hub)**.
 4. Introduce el **Token** y el **Secret** obtenidos en la app de SwitchBot y pulsa **Enviar**.
 5. Los sensores vinculados a tu Hub aparecerán automáticamente como entidades.
-
----
-
-### Último paso antes de subirlo a GitHub
-
-Una vez subas todos los archivos (`hacs.json`, `README.md`, `.gitignore` y la carpeta `custom_components/`) a tu repositorio en GitHub:
-
-1. Entra en la pestaña **Releases** (en la barra lateral derecha de tu repositorio en GitHub).
-2. Pulsa **Create a new release**.
-3. En **Choose a tag**, escribe `v1.0.0` y selecciona _Create new tag: v1.0.0 on publish_.
-4. Ponle un título (por ejemplo, `v1.0.0 - Lanzamiento inicial`) y pulsa **Publish release**.
-
-Sin esa _release_ publicada, HACS no te dejará descargar el repositorio cuando lo añadas como repositorio personalizado.
