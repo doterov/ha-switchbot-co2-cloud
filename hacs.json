@@ -1,0 +1,5 @@
+{
+  "name": "SwitchBot CO2 & Meter (Cloud Hub)",
+  "render_readme": true,
+  "domains": ["sensor"]
+}

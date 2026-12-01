@@ -1,0 +1,34 @@
+# Archivos compilados y caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Entornos virtuales y paquetes
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+dist/
+build/
+
+# IDEs y Editores (VS Code, PyCharm, etc.)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Archivos del Sistema Operativo (macOS / Windows / Linux)
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Variables de entorno y credenciales locales (muy importante)
+.env
+secrets.yaml
+
+# Archivos de pruebas y cobertura
+.pytest_cache/
+.coverage
+htmlcov/
