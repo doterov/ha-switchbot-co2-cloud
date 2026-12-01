@@ -1,9 +1,9 @@
 {
   "domain": "switchbot_co2_cloud",
   "name": "SwitchBot CO2 & Meter (Cloud Hub)",
-  "codeowners": ["@tu_usuario_github"],
+  "codeowners": ["@doterov"],
   "config_flow": true,
-  "documentation": "https://github.com/tu_usuario_github/ha-switchbot-co2-cloud",
+  "documentation": "https://github.com/doterov/ha-switchbot-co2-cloud",
   "iot_class": "cloud_polling",
   "requirements": ["aiohttp>=3.8.0"],
   "version": "1.0.0"

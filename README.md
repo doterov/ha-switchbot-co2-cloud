@@ -31,7 +31,7 @@ _Custom integration for **Home Assistant** (**HACS** compatible) to connect Swit
 2. Haz clic en el menú de tres puntos (arriba a la derecha) y selecciona **Repositorios personalizados** (_Custom repositories_).
 3. Añade la URL de este repositorio:
 
-   https://github.com/tu_usuario_github/ha-switchbot-co2-cloud
+   https://github.com/doterov/ha-switchbot-co2-cloud
 
 4. En la categoría selecciona **Integración** (_Integration_) y pulsa **Añadir** (_Add_).
 5. Busca **SwitchBot CO2 & Meter (Cloud Hub)** en HACS y pulsa **Descargar** (_Download_).
